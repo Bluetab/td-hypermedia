@@ -4,7 +4,7 @@ defmodule TdHypermedia.MixProject do
   def project do
     [
       app: :td_hypermedia,
-      version: "8.15.1",
+      version: "8.15.2",
       elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       deps: deps()
@@ -23,7 +23,7 @@ defmodule TdHypermedia.MixProject do
     [
       {:phoenix, "~> 1.8.0"},
       {:phoenix_view, "~> 2.0"},
-      {:gettext, "~> 1.0.0"},
+      {:gettext, "~> 1.1.0"},
       {:canada, "~> 2.0.0"},
       {:credo, "~> 1.7.11", only: [:dev, :test], runtime: false}
     ]

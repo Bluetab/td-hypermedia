@@ -1,5 +1,11 @@
 # Changelog
 
+## [8.15.2] 2026-12-04
+
+### Changed
+
+- [TD-8673] Update `gettext` to `~> 1.1.0`. Services that depend on this library must use Gettext 1.1
+
 ## [8.15.1] 2026-11-25
 
 ### Changed
