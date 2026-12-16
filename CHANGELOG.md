@@ -1,5 +1,11 @@
 # Changelog
 
+## [8.15.4] 2026-12-16
+
+### Changed
+
+- [TD-8673] Update `phoenix` to 1.8.19 in the lockfile.
+
 ## [8.15.3] 2026-12-14
 
 ### Changed
