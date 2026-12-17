@@ -1,5 +1,17 @@
 # Changelog
 
+## [8.15.4] 2026-12-16
+
+### Changed
+
+- [TD-8673] Update `phoenix` to 1.8.19 in the lockfile.
+
+## [8.15.3] 2026-12-14
+
+### Changed
+
+- [TD-8673] Update `phoenix` to 1.8.18, `plug` to 1.20.6 and `websock` to 0.5.4 in the lockfile. `phoenix` 1.8.18 fixes CVE-2026-121807 and `plug` 1.20.5 fixes CVE-2026-130409 and CVE-2026-135639
+
 ## [8.15.2] 2026-12-04
 
 ### Changed
