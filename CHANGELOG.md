@@ -1,5 +1,11 @@
 # Changelog
 
+## [8.15.5] 2026-12-18
+
+### Changed
+
+- [TD-8673] Release the tracked `AGENTS.md` and `CLAUDE.md` (TD-8778) under a tag, so the services pin the tip of `master`
+
 ## [8.15.4] 2026-12-16
 
 ### Changed
